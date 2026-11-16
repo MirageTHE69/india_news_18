@@ -15,7 +15,7 @@ const STORAGE_KEYS = {
 
 // Bump when new stories are added to INSTAGRAM_STORIES, so browsers that
 // already hold saved data pick them up without losing what they have stored.
-const SEED_VERSION = 3;
+const SEED_VERSION = 4;
 
 const DEFAULT_SETTINGS = {
   siteName: 'India News 18',
@@ -48,6 +48,162 @@ const TELE_MANAS = 'If you or someone close to you is going through financial or
 const TELE_MANAS_GU = 'જો તમે કે તમારા કોઈ પ્રિયજન આર્થિક કે માનસિક તણાવમાંથી પસાર થઈ રહ્યા હોય, તો એકલા ન રહો. ટેલી-માનસ હેલ્પલાઇન 14416 પર 24 કલાક નિઃશુલ્ક મદદ ઉપલબ્ધ છે, ગુજરાતીમાં પણ.';
 
 const INSTAGRAM_STORIES = [
+  {
+    code: 'Dfy2TaWIMso',
+    kind: 'reel',
+    publishedAt: '2026-11-16T07:44:27.000Z',
+    category: 'City',
+    videoCategory: 'Vadodara Breaking',
+    filterType: 'Bulletins',
+    location: 'Bill-Chapad Road',
+    title: 'Man killed after collision with VMC garbage van on Bill-Chapad Road; van had no number plate',
+    titleGu: 'મનપાની કચરા ગાડીની અડફેટે યુવકનું મોત: ગાડી પર નંબર પ્લેટ જ નહીં',
+    excerpt: 'Pravinbhai Tadvi, who was returning after dropping off his mother, died in a collision with a Vadodara Municipal Corporation garbage van on Bill-Chapad Road.',
+    excerptGu: 'વડોદરાના બિલ-ચાપડ રોડ પર મહાનગરપાલિકાની કચરા ગાડી સાથે ટક્કરમાં માતાને મૂકીને પરત ફરી રહેલા પ્રવીણભાઈ તડવીનું મોત નીપજ્યું.',
+    points: [
+      'The garbage van involved in the accident had no number plate.',
+      'Some time ago, a child was also killed after being hit by a garbage van in Makarpura.',
+      'The accident again raises questions about the safety and operation of the corporation’s garbage vans.'
+    ],
+    pointsGu: [
+      'અકસ્માત સર્જનાર કચરા ગાડી પર નંબર પ્લેટ જ નહોતી',
+      'થોડા સમય અગાઉ મકરપુરામાં પણ કચરા ગાડીની અડફેટે બાળકનું મોત થયું હતું',
+      'મનપાની કચરા ગાડીઓની સુરક્ષા અને સંચાલન સામે ફરી સવાલો'
+    ],
+    tags: ['Vadodara', 'VMC', 'Road Safety'],
+    isTrending: true
+  },
+  {
+    code: 'Dfy1qDMIQNK',
+    kind: 'reel',
+    publishedAt: '2026-11-16T07:38:48.000Z',
+    category: 'Crime',
+    videoCategory: 'Vadodara Breaking',
+    filterType: 'Bulletins',
+    location: 'SSG Hospital',
+    title: 'MD drugs seized from a Thar near SSG Hospital; is Vadodara’s drug network active again?',
+    titleGu: 'SSG હોસ્પિટલ પાસે થારમાંથી MD ડ્રગ્સ ઝડપાયું: વડોદરામાં ફરી એક્ટિવ થયું ડ્રગ્સ નેટવર્ક?',
+    excerpt: 'MD drugs were seized from a Thar vehicle near SSG Hospital in a joint operation by the LCB and police.',
+    excerptGu: 'વડોદરાની SSG હોસ્પિટલ પાસે LCB અને પોલીસની સંયુક્ત કાર્યવાહીમાં એક થાર ગાડીમાંથી MD ડ્રગ્સ ઝડપાયું.',
+    points: [
+      'Preliminary details put the seizure at about 11 grams of MD drugs.',
+      'Police are investigating every angle, including whether the accused was under the influence.',
+      'The accused has been sent to jail.',
+      'If you have any information about drugs, inform the police immediately.'
+    ],
+    pointsGu: [
+      'આશરે 11 ગ્રામ MD ડ્રગ્સ ઝડપાયું હોવાની પ્રાથમિક વિગત',
+      'આરોપી નશામાં હતો કે કેમ સહિતના તમામ પાસાઓ પર તપાસ',
+      'હાલ આરોપી જેલ હવાલે',
+      'ડ્રગ્સ અંગે કોઈ માહિતી હોય તો તરત પોલીસને જાણ કરો'
+    ],
+    tags: ['Vadodara Police', 'LCB', 'Drugs'],
+    isLead: true,
+    isBreaking: true,
+    isTrending: true
+  },
+  {
+    code: 'Dfy0jOXISUU',
+    kind: 'reel',
+    publishedAt: '2026-11-16T07:29:08.000Z',
+    category: 'City',
+    videoCategory: 'Vadodara News',
+    filterType: 'Ground reports',
+    location: 'Karelibaug',
+    title: 'Jai Jalaram: devotees throng Karelibaug temple on Jalaram Bapa’s 227th birth anniversary',
+    titleGu: 'જય જલારામ! જલારામ બાપાની 227મી જન્મજયંતિની ભક્તિભાવપૂર્વક ઉજવણી',
+    excerpt: 'Devotees gathered from early morning for darshan at the Jalaram temple in Karelibaug, Vadodara, to mark the 227th birth anniversary of Sant Shiromani Jalaram Bapa.',
+    excerptGu: 'વડોદરાના કારેલીબાગ સ્થિત જલારામ મંદિરે વહેલી સવારથી જ ભક્તો દર્શન માટે ઉમટી પડ્યા.',
+    points: [
+      'Devotees of all ages, from young children to the elderly, came for darshan.',
+      'Gujarat government chief whip and Raopura MLA Balkrishna Shukla also offered prayers and sought blessings.',
+      'Jalaram Bapa’s message of service, dedication and humanity is summed up in his motto: “Service is the highest duty.”'
+    ],
+    pointsGu: [
+      'નાના બાળકોથી લઈને વડીલો સુધીના શ્રદ્ધાળુઓએ બાપાના દર્શન કરી ધન્યતા અનુભવી',
+      'ગુજરાત સરકારના મુખ્ય દંડક અને રાવપુરાના ધારાસભ્ય બાળકૃષ્ણ શુક્લાએ પણ જલારામ બાપાના દર્શન કરી આશીર્વાદ મેળવ્યા',
+      'સેવા, સમર્પણ અને માનવતાનો સંદેશ આપનાર જલારામ બાપાનો જીવનમંત્ર હતો, “સેવા એ જ પરમધર્મ”'
+    ],
+    tags: ['Vadodara', 'Jalaram Jayanti', 'Karelibaug'],
+    isTrending: true
+  },
+  {
+    code: 'Dfy0DHXoUy0',
+    kind: 'reel',
+    publishedAt: '2026-11-16T07:24:45.000Z',
+    category: 'Crime',
+    videoCategory: 'Vadodara Breaking',
+    filterType: 'Bulletins',
+    location: 'Vadodara',
+    title: 'Habitual vehicle thief caught; three stolen two-wheelers recovered',
+    titleGu: 'વડોદરામાં રીઢો વાહનચોર ઝડપાયો: ચોરીના 3 ટુ-વ્હીલર કબજે',
+    excerpt: 'Acting on a tip-off, the City police surveillance team caught Bhupendra Rana, a habitual thief who stole two-wheelers from the Mangal Bazar, Bank Road and Varasiya areas.',
+    excerptGu: 'વડોદરાના મંગળબજાર, બેન્ક રોડ અને વારસિયા વિસ્તારમાંથી ટુ-વ્હીલરની ચોરી કરનાર રીઢા વાહનચોર ભુપેન્દ્ર રાણાને સિટી પોલીસની સર્વેલન્સ ટીમે બાતમીના આધારે ઝડપી પાડ્યો.',
+    points: [
+      'Three stolen two-wheelers were recovered from the accused.',
+      'Three cases at City police station and Varasiya police station have been solved.',
+      'Always lock the handle when you park your vehicle.'
+    ],
+    pointsGu: [
+      'આરોપી પાસેથી ચોરીના ત્રણ ટુ-વ્હીલર કબજે',
+      'સિટી પોલીસ અને વારસિયા પોલીસ સ્ટેશનના ત્રણ ગુનાનો ભેદ ઉકેલાયો',
+      'વાહન પાર્ક કરો ત્યારે હેન્ડલ લોક જરૂર લગાવો'
+    ],
+    tags: ['Vadodara Police', 'Vehicle Theft']
+  },
+  {
+    code: 'DfxamxgoDQN',
+    kind: 'reel',
+    publishedAt: '2026-11-15T18:23:11.000Z',
+    category: 'City',
+    videoCategory: 'Vadodara Breaking',
+    filterType: 'Bulletins',
+    location: 'Makarpura railway station',
+    title: 'Youth suffers severe electric shock after climbing goods train container at Makarpura station',
+    titleGu: 'માલગાડીના કન્ટેનર પર ચઢેલા યુવકને લાગ્યો જોરદાર વીજ કરંટ',
+    excerpt: 'A youth aged 18 to 20 suffered a severe electric shock after climbing onto a goods train container at Makarpura railway station in Vadodara.',
+    excerptGu: 'વડોદરાના મકરપુરા રેલવે સ્ટેશન પર 18-20 વર્ષનો એક યુવક માલગાડીના કન્ટેનર પર ચઢી જતાં તેને જોરદાર વીજ કરંટ લાગ્યો.',
+    points: [
+      'The youth is reported to live near Maneja crossing.',
+      'Why he climbed onto the container, whether to make a reel or for some other reason, will be known only after the police investigation.',
+      'Never risk your life for a reel or a stunt. The high-voltage overhead wires above trains are deadly.'
+    ],
+    pointsGu: [
+      'યુવક માણેજા ક્રોસિંગ નજીક રહેતો હોવાનું જાણવા મળ્યું છે',
+      'યુવક કન્ટેનર પર કેમ ચઢ્યો હતો, રીલ બનાવવા કે અન્ય કોઈ કારણે, તેનો ખુલાસો પોલીસ તપાસ બાદ જ થશે',
+      'રીલ કે સ્ટંટ માટે ક્યારેય જીવ જોખમમાં ન મૂકો. ટ્રેનના ઉપરના હાઈ વોલ્ટેજ વાયર જીવલેણ છે'
+    ],
+    tags: ['Makarpura', 'Railway Safety']
+  },
+  {
+    code: 'DfhT-heIYT5',
+    kind: 'reel',
+    publishedAt: '2026-11-09T12:17:25.000Z',
+    category: 'City',
+    videoCategory: 'Vadodara News',
+    filterType: 'Ground reports',
+    location: 'Vadodara',
+    title: '62 fire calls in 24 hours over Diwali; fire brigade on the run all night, no casualties',
+    titleGu: 'દિવાળીમાં 24 કલાકમાં આગના 62 કોલ: ફાયર બ્રિગેડ રાતભર દોડતું રહ્યું',
+    excerpt: 'Amid the Diwali fireworks, Vadodara saw many fires, but the alertness of the fire department averted any major disaster.',
+    excerptGu: 'દિવાળીની આતશબાજી વચ્ચે વડોદરા શહેરમાં આગની અનેક ઘટનાઓ સામે આવી, પરંતુ ફાયર વિભાગની સતર્કતાથી કોઈ મોટી દુર્ઘટના ટળી.',
+    points: [
+      '62 fire calls in all in 24 hours.',
+      '44 calls after 10 p.m. and 18 during the day.',
+      'Most fires started when sparks from firecrackers fell on garbage.',
+      'Not a single major call, and no casualties.',
+      'In an emergency, 112 works, and the old numbers 100 and 101 are also active.'
+    ],
+    pointsGu: [
+      '24 કલાકમાં આગના કુલ 62 કોલ',
+      'રાત્રે 10 વાગ્યા બાદ 44 અને દિવસ દરમિયાન 18 કોલ',
+      'મોટાભાગની આગ ફટાકડાની ચિનગારી કચરામાં પડતાં લાગી',
+      'એક પણ મેજર કોલ નહીં, કોઈ જાનહાનિ નહીં',
+      'ઈમરજન્સીમાં 112 સાથે જૂના 100 અને 101 નંબર પણ કાર્યરત છે'
+    ],
+    tags: ['Vadodara Fire Brigade', 'Diwali Safety'],
+    isTrending: true
+  },
   {
     code: 'DfNA4i2oANS',
     kind: 'reel',
@@ -365,7 +521,6 @@ const INSTAGRAM_STORIES = [
       'સારવાર કરાવતા પહેલાં ડોક્ટરની ડિગ્રી અને રજિસ્ટ્રેશન જરૂર તપાસો'
     ],
     tags: ['Vadodara', 'Bogus Doctor', 'SOG'],
-    isLead: true,
     isBreaking: true,
     isTrending: true
   },
