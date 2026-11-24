@@ -15,7 +15,7 @@ const STORAGE_KEYS = {
 
 // Bump when new stories are added to INSTAGRAM_STORIES, so browsers that
 // already hold saved data pick them up without losing what they have stored.
-const SEED_VERSION = 4;
+const SEED_VERSION = 5;
 
 const DEFAULT_SETTINGS = {
   siteName: 'India News 18',
@@ -43,11 +43,205 @@ const DEFAULT_TICKERS = [
 // Stories published from the newsroom's Instagram account (@indianews18_).
 // Each one becomes both an article and a video/reel entry. The original
 // Gujarati copy ships alongside the English so the Gujarati edition shows the
-// newsroom's own wording instead of a machine translation.
+// newsroom's own wording instead of a machine translation. `cardTag` is only
+// the place label printed on a story's headline image when it isn't Vadodara.
 const TELE_MANAS = 'If you or someone close to you is going through financial or mental stress, do not stay alone. The Tele-MANAS helpline 14416 offers free help 24 hours a day, including in Gujarati.';
 const TELE_MANAS_GU = 'જો તમે કે તમારા કોઈ પ્રિયજન આર્થિક કે માનસિક તણાવમાંથી પસાર થઈ રહ્યા હોય, તો એકલા ન રહો. ટેલી-માનસ હેલ્પલાઇન 14416 પર 24 કલાક નિઃશુલ્ક મદદ ઉપલબ્ધ છે, ગુજરાતીમાં પણ.';
 
 const INSTAGRAM_STORIES = [
+  {
+    code: 'DgE4NuLyb83',
+    kind: 'reel',
+    publishedAt: '2026-11-23T07:47:29.000Z',
+    category: 'City',
+    videoCategory: 'Gujarat News',
+    filterType: 'Bulletins',
+    location: 'Kheda–Dholka Highway',
+    title: 'Eicher truck loaded with paddy overturns on Kheda–Dholka highway; 500 maunds of paddy spill on road',
+    titleGu: 'ખેડા-ધોળકા હાઈવે પર ડાંગર ભરેલી આઈસર પલટી: 500 મણ ડાંગર રસ્તા પર વેરવિખેર',
+    excerpt: 'An Eicher truck loaded with paddy overturned near Gandhipura on the Kheda–Dholka highway. Fortunately, no one was injured.',
+    excerptGu: 'ખેડા-ધોળકા હાઈવે પર ગાંધીપુરા નજીક ડાંગર ભરેલી આઈસર ગાડી પલટી ગઈ. સદનસીબે અકસ્માતમાં કોઈને ઈજા થઈ નથી.',
+    points: [
+      'The truck was going from Kadi towards Tarapur.',
+      'A pair of rear tyres broke, the driver lost control of the steering and the truck overturned on the road.',
+      'About 500 maunds of paddy it was carrying spilled across the road.',
+      'No one was injured and there were no casualties.',
+      'Get the tyres of heavy vehicles checked regularly.'
+    ],
+    pointsGu: [
+      'કડીથી તારાપુર તરફ જઈ રહી હતી આઈસર',
+      'પાછળના ટાયરનો જોટો તૂટી જતાં ચાલકે સ્ટિયરિંગ પરથી કાબૂ ગુમાવ્યો અને ગાડી રસ્તા પર પલટી ગઈ',
+      'ગાડીમાં ભરેલું અંદાજે 500 મણ ડાંગર રસ્તા પર વેરવિખેર થઈ ગયું',
+      'અકસ્માતમાં કોઈને ઈજા થઈ નથી અને કોઈ જાનહાનિ પણ નથી',
+      'ભારે વાહનોના ટાયરની નિયમિત તપાસ કરાવો'
+    ],
+    tags: ['Kheda', 'Dholka', 'Highway Accident'],
+    cardTag: 'ખેડા'
+  },
+  {
+    code: 'DgE3MzVyjyk',
+    kind: 'reel',
+    publishedAt: '2026-11-23T07:38:37.000Z',
+    category: 'Crime',
+    videoCategory: 'Vadodara Breaking',
+    filterType: 'Bulletins',
+    location: 'Haveli Char Rasta, Makarpura',
+    title: 'Makarpura police raid online cricket betting; two held with 26 mobile phones and 4 laptops',
+    titleGu: 'ક્રિકેટ સટ્ટા પર મકરપુરા પોલીસનો દરોડો: 26 મોબાઇલ, 4 લેપટોપ સાથે 2 ઝડપાયા',
+    excerpt: 'During a raid at Paradise Palms near Haveli Char Rasta, Makarpura police found online betting under way on the England–Australia T20 match.',
+    excerptGu: 'વડોદરાની મકરપુરા પોલીસે હવેલી ચાર રસ્તા પાસે આવેલા પેરેડાઇઝ પામ્સમાં રેડ દરમિયાન ઇંગ્લેન્ડ-ઓસ્ટ્રેલિયા T-20 મેચ પર ઓનલાઈન સટ્ટો રમાતો હોવાનો ખુલાસો કર્યો.',
+    points: [
+      'The betting network was being run through WhatsApp groups.',
+      'Police caught two men who were betting.',
+      'Seized: ₹1,52,410 in cash, 26 mobile phones and 4 laptops, worth ₹5,65,410 in all.',
+      'A case has been registered under the Gambling Act and legal action is under way.'
+    ],
+    pointsGu: [
+      'વોટ્સએપ ગ્રુપ મારફતે સટ્ટાનું નેટવર્ક ચલાવાતું હોવાનું સામે આવ્યું',
+      'પોલીસે સટ્ટો રમતા બે શખ્સોને ઝડપી પાડ્યા',
+      '₹1,52,410 રોકડ, 26 મોબાઇલ ફોન અને 4 લેપટોપ મળી કુલ ₹5,65,410નો મુદ્દામાલ જપ્ત',
+      'જુગારધારા હેઠળ ગુનો નોંધી કાયદેસરની કાર્યવાહી હાથ ધરાઈ'
+    ],
+    tags: ['Makarpura', 'Cricket Betting', 'Vadodara Police'],
+    isLead: true,
+    isBreaking: true,
+    isTrending: true
+  },
+  {
+    code: 'DgExH5byZWF',
+    kind: 'reel',
+    publishedAt: '2026-11-23T06:45:31.000Z',
+    category: 'Crime',
+    videoCategory: 'Gujarat News',
+    filterType: 'Bulletins',
+    location: 'Thakkar Faliya, Dahod',
+    title: 'Dahod: speeding car hits five vehicles in Thakkar Faliya, woman injured; driver arrested',
+    titleGu: 'દાહોદમાં બેકાબૂ કારનો આતંક: 5 વાહનો અડફેટે, મહિલા ઈજાગ્રસ્ત',
+    excerpt: 'Late at night in the crowded Thakkar Faliya area of Dahod, a driver lost control of his car, which hit five vehicles and injured a woman.',
+    excerptGu: 'દાહોદ શહેરના ભરચક ઠક્કર ફળિયા વિસ્તારમાં મોડી રાત્રે કાર ચાલકે સ્ટેરીંગ પરનો કાબૂ ગુમાવતાં કારે 5 વાહનોને અડફેટે લીધા, જેમાં એક મહિલા ઈજાગ્રસ્ત થઈ.',
+    points: [
+      'Police rushed to the spot, arrested the car driver and began further investigation.',
+      'The whole incident was caught on CCTV.',
+      'Drive slowly and carefully in crowded areas.'
+    ],
+    pointsGu: [
+      'પોલીસ કાફલો ઘટનાસ્થળે દોડી આવ્યો અને કાર ચાલકની ધરપકડ કરી વધુ તપાસ હાથ ધરી',
+      'સમગ્ર ઘટના CCTVમાં કેદ થઈ છે',
+      'ભીડવાળા વિસ્તારોમાં વાહન ધીમે અને સાવચેતીથી ચલાવો'
+    ],
+    tags: ['Dahod', 'Road Accident'],
+    cardTag: 'દાહોદ'
+  },
+  {
+    code: 'DgEu3nxyJgf',
+    kind: 'reel',
+    publishedAt: '2026-11-23T06:25:49.000Z',
+    category: 'Crime',
+    videoCategory: 'Vadodara Breaking',
+    filterType: 'Ground reports',
+    location: 'Navlakhi ground',
+    title: 'Vadodara police raid 8 drug “dark spots” at once; 40 caught drink-driving',
+    titleGu: 'નશેડીઓ પર વડોદરા પોલીસની સર્જિકલ સ્ટ્રાઇક: 8 ડાર્ક સ્પોટ પર એકસાથે દરોડા',
+    excerpt: 'In a night-time crackdown on drugs, Vadodara police raided eight dark spots at the same time, including Navlakhi ground, known as a drug hotspot.',
+    excerptGu: 'ડ્રગ્સના દૂષણ સામે સર્જિકલ સ્ટ્રાઇક કરતાં વડોદરા પોલીસે નવલખી મેદાન સહિત શહેરના એકસાથે 8 ડાર્ક સ્પોટ પર દરોડા પાડ્યા.',
+    points: [
+      'Police caught addicts who become active after dark.',
+      'The raids were carried out with the dog squad.',
+      'The anti-drug drive has alarmed the drug mafia.',
+      '40 people were also caught driving after drinking during the drive.'
+    ],
+    pointsGu: [
+      'અંધારું પડતાં સક્રિય થતા નશેબાજોને પોલીસે દબોચ્યા',
+      'ડોગ સ્ક્વોડ સાથે દરોડા પાડવામાં આવ્યા',
+      'પોલીસની એન્ટી ડ્રગ્સ ડ્રાઇવથી ડ્રગ્સ માફિયાઓમાં ફફડાટ',
+      'ડ્રાઇવ દરમિયાન દારૂ પીને ગાડી હંકારતા 40 લોકો પણ પકડાયા'
+    ],
+    tags: ['Vadodara Police', 'Anti-Drug Drive', 'Navlakhi'],
+    isTrending: true
+  },
+  {
+    code: 'DgEt6xhyhjW',
+    kind: 'reel',
+    publishedAt: '2026-11-23T06:17:31.000Z',
+    category: 'Politics',
+    videoCategory: 'Vadodara Politics',
+    filterType: 'Interviews',
+    location: 'Dabhoi',
+    title: '“I fear no one”: Dabhoi MLA Shailesh Mehta warns sand and soil thieves',
+    titleGu: '“ડંકો વગાડીને કહું છું, કોઈનાથી ડરતો નથી!” ડભોઈ ધારાસભ્યનો હુંકાર',
+    excerpt: 'Dabhoi MLA Shaileshbhai Mehta has openly warned those involved in illegal sand and soil mining.',
+    excerptGu: 'ડભોઈના ધારાસભ્ય શૈલેષભાઈ મહેતાએ રેતીચોરી અને માટીચોરી કરનારાઓને ખુલ્લી ચેતવણી આપી છે.',
+    points: [
+      'He made the outspoken remarks at a Snehmilan programme.',
+      'He also referred to an application and investigation at the Chhota Udepur CID.',
+      '“We will protect you as long as you remain members of the family,” the MLA said.',
+      'Taking an aggressive stand against illegal mining, he said: “I say it with a drumbeat, I am not afraid of anyone.”'
+    ],
+    pointsGu: [
+      'સ્નેહમિલન કાર્યક્રમમાં બેબાક નિવેદન',
+      'છોટાઉદેપુર CIDમાં થયેલી અરજી અને તપાસનો પણ ઉલ્લેખ',
+      '“પરિવારના સભ્ય બની રહેશો ત્યાં સુધી બચાવ કરીશું”',
+      'ગેરકાયદે ખનન કરનારાઓ સામે આક્રમક વલણ: “ડંકો વગાડીને કહું છું, કોઈનાથી ડરતો નથી”'
+    ],
+    tags: ['Dabhoi', 'Shailesh Mehta', 'Illegal Mining'],
+    cardTag: 'ડભોઈ'
+  },
+  {
+    code: 'DgEsyZUIBIB',
+    kind: 'reel',
+    publishedAt: '2026-11-23T06:07:38.000Z',
+    category: 'Politics',
+    videoCategory: 'Vadodara Politics',
+    filterType: 'Bulletins',
+    location: 'Padra',
+    title: 'Padra Congress members join BJP; MLA Chaitanyasinh Zala challenges Rahul Gandhi to a debate',
+    titleGu: 'પાદરા કોંગ્રેસમાં ગાબડું: ધારાસભ્યની રાહુલ ગાંધીને ચર્ચાની ચેલેન્જ',
+    excerpt: 'Members of Padra municipality and the taluka panchayat, along with a large number of Congress workers, have joined the BJP.',
+    excerptGu: 'વડોદરા જિલ્લાના પાદરા તાલુકા અને શહેર કોંગ્રેસમાં મોટું ગાબડું પડ્યું છે; પાદરા નગરપાલિકાના સદસ્યો અને તાલુકા પંચાયતના સદસ્યો સાથે મોટી સંખ્યામાં કોંગ્રેસ કાર્યકરો ભાજપમાં જોડાયા.',
+    points: [
+      'The switch is a major blow to the Congress in Padra taluka and town.',
+      'On the occasion, Padra MLA Chaitanyasinh Zala challenged Rahul Gandhi to debate him.',
+      '“If you want a debate, an MLA is enough for you; our Prime Minister Modi will not need to come,” he said.'
+    ],
+    pointsGu: [
+      'પાદરા તાલુકા અને શહેર કોંગ્રેસમાં મોટું ગાબડું',
+      'પાદરાના ધારાસભ્ય ચૈતન્યસિંહ ઝાલાએ રાહુલ ગાંધીને ચર્ચા (ડિબેટ)ની ચેલેન્જ આપી',
+      '“ચર્ચા કરવી હોય તો ધારાસભ્ય તમને કાફી છે, અમારા વડાપ્રધાન મોદીજીને આવવાની જરૂર નહીં પડે”'
+    ],
+    tags: ['Padra', 'BJP', 'Congress'],
+    cardTag: 'પાદરા',
+    isTrending: true
+  },
+  {
+    code: 'DgDP6y8oDLh',
+    kind: 'reel',
+    publishedAt: '2026-11-22T16:36:08.000Z',
+    category: 'City',
+    videoCategory: 'Vadodara District',
+    filterType: 'Ground reports',
+    location: 'Udalpur, Desar',
+    title: 'Modern-day Shravan Kumar: Bihar youth running to the 12 Jyotirlingas for his mother reaches Desar',
+    titleGu: 'કળિયુગના શ્રવણકુમાર! માતા માટે 12 જ્યોતિર્લિંગની દોડીને યાત્રા',
+    excerpt: 'Monubhai, a 19-year-old devotee of Shiva from Bihar, has vowed to run to the 12 Jyotirlingas and the Char Dham so that his mother recovers from her illness. He reached Udalpur village in Desar taluka.',
+    excerptGu: 'માતાની બીમારીમાંથી મુક્તિ મળે તે માટે બિહારના 19 વર્ષીય શિવભક્ત મોનુભાઈએ 12 જ્યોતિર્લિંગ અને ચારધામની દોડીને યાત્રા કરવાની માનતા રાખી છે; તેઓ ડેસર તાલુકાના ઉદલપુર ગામે પહોંચ્યા.',
+    points: [
+      'Villagers and Shiva devotees gave him a grand welcome to the beat of a DJ.',
+      'He has completed darshan at 8 Jyotirlingas so far and has now reached Gujarat.',
+      'He runs 30 to 50 kilometres every day.',
+      'Villagers gathered in Udalpur chanting “Har Har Mahadev”, and Desar police made security arrangements.',
+      'Seeing his devotion to his mother and to Shiva, people have called him the “Shravan Kumar of Kaliyug”.'
+    ],
+    pointsGu: [
+      'ગ્રામજનો અને શિવભક્તોએ ડીજેના તાલે ભવ્ય સ્વાગત કર્યું',
+      'અત્યાર સુધીમાં 8 જ્યોતિર્લિંગનાં દર્શન પૂર્ણ કરી ગુજરાત પહોંચ્યા',
+      'દરરોજ 30થી 50 કિલોમીટર દોડીને યાત્રા',
+      'ઉદલપુરમાં ‘હર હર મહાદેવ’ના નાદ સાથે ગ્રામજનો ઉમટી પડ્યા, ડેસર પોલીસ દ્વારા બંદોબસ્ત ગોઠવાયો',
+      'લોકોએ મોનુભાઈને ‘કળિયુગના શ્રવણકુમાર’નું બિરુદ આપ્યું'
+    ],
+    tags: ['Desar', 'Shivbhakt', 'Har Har Mahadev'],
+    cardTag: 'ડેસર',
+    isTrending: true
+  },
   {
     code: 'Dfy2TaWIMso',
     kind: 'reel',
@@ -98,7 +292,6 @@ const INSTAGRAM_STORIES = [
       'ડ્રગ્સ અંગે કોઈ માહિતી હોય તો તરત પોલીસને જાણ કરો'
     ],
     tags: ['Vadodara Police', 'LCB', 'Drugs'],
-    isLead: true,
     isBreaking: true,
     isTrending: true
   },
