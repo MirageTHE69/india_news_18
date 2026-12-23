@@ -15,7 +15,7 @@ const STORAGE_KEYS = {
 
 // Bump when new stories are added to INSTAGRAM_STORIES, so browsers that
 // already hold saved data pick them up without losing what they have stored.
-const SEED_VERSION = 6;
+const SEED_VERSION = 7;
 
 const DEFAULT_SETTINGS = {
   siteName: 'India News 18',
@@ -50,6 +50,191 @@ const TELE_MANAS_GU = 'જો તમે કે તમારા કોઈ પ્�
 
 const INSTAGRAM_STORIES = [
   {
+    code: 'DhSKvboSnXM',
+    kind: 'reel',
+    publishedAt: '2026-12-23T08:10:53.000Z',
+    category: 'Crime',
+    videoCategory: 'Vadodara District',
+    filterType: 'Bulletins',
+    location: 'Muval, Savli',
+    title: 'Savli: Vadodara rural LCB seizes 1,920 bottles of foreign liquor near Muval village; two detained',
+    titleGu: 'સાવલીના મુવાલ ગામની સીમમાંથી વિદેશી દારૂનો મોટો જથ્થો ઝડપાયો',
+    excerpt: 'Vadodara rural LCB raided the outskirts of Muval village on the Mevli–Savli road and caught liquor being smuggled.',
+    excerptGu: 'મેવલીથી સાવલી રોડ પર મુવાલ ગામની સીમમાં વડોદરા ગ્રામ્ય LCBએ દરોડો પાડી દારૂની હેરાફેરી ઝડપી પાડી છે.',
+    points: [
+      '1,920 bottles were seized from 40 boxes of foreign liquor.',
+      'The liquor is worth ₹6,43,200.',
+      'A vehicle worth ₹5 lakh used for smuggling was seized.',
+      'Two mobile phones were also seized.',
+      'Goods worth ₹11,53,200 in all were seized.',
+      'Police have detained two accused and begun legal action.'
+    ],
+    pointsGu: [
+      'વિદેશી દારૂની 40 પેટીમાંથી કુલ 1,920 બોટલ જપ્ત',
+      'દારૂના જથ્થાની કિંમત ₹6,43,200',
+      'હેરાફેરીમાં વપરાયેલી ₹5 લાખની ગાડી કબજે',
+      'બે મોબાઈલ ફોન પણ જપ્ત',
+      'કુલ ₹11,53,200નો મુદ્દામાલ કબજે',
+      'પોલીસે બે આરોપીઓની અટકાયત કરી કાયદેસરની કાર્યવાહી હાથ ધરી'
+    ],
+    tags: ['Savli', 'LCB', 'Prohibition'],
+    cardTag: 'સાવલી',
+    isLead: true,
+    isBreaking: true,
+    isTrending: true
+  },
+  {
+    code: 'DhSKUT3SNjg',
+    kind: 'reel',
+    publishedAt: '2026-12-23T08:07:11.000Z',
+    category: 'City',
+    videoCategory: 'Vadodara District',
+    filterType: 'Ground reports',
+    location: 'K.J. Campus, Savli',
+    title: 'Savli: anti-drug awareness drive at K.J. Campus; students urged to stay away from drugs',
+    titleGu: 'સાવલીના K.J. કેમ્પસમાં નશામુક્તિ અભિયાન: વિદ્યાર્થીઓને નશાથી દૂર રહેવાની અપીલ',
+    excerpt: 'As part of the anti-drug campaign running across the country and Gujarat, an awareness programme for students was held at K.J. Campus in Savli.',
+    excerptGu: 'દેશભરમાં અને ગુજરાતમાં ચાલી રહેલા નશામુક્તિ અભિયાન અંતર્ગત સાવલી ખાતે આવેલા K.J. કેમ્પસમાં વિદ્યાર્થીઓ માટે જનજાગૃતિ કાર્યક્રમ યોજાયો હતો.',
+    points: [
+      'The programme was chaired by Vadodara district rural police DySP Dr. K.K. Thakur.',
+      'Managing trustee Dharmeshbhai Pandya and Savli PI K.J. Chauhan were present.',
+      'Students from several faculties took part.',
+      'Students took the pledge “Say Yes to Life, No to Drugs”.',
+      'Drugs break up not just one person but the whole family; students were given a deeper understanding of how to stay away from them.',
+      'To share information about drugs, call the MANAS helpline 1933.'
+    ],
+    pointsGu: [
+      'વડોદરા જિલ્લા ગ્રામ્ય પોલીસના DySP ડૉ. કે.કે. ઠાકુરની અધ્યક્ષતામાં કાર્યક્રમ',
+      'મેનેજીંગ ટ્રસ્ટી ધર્મેશભાઈ પંડ્યા અને સાવલી PI કે.જે. ચૌહાણ ઉપસ્થિત',
+      'વિવિધ ફેકલ્ટીના વિદ્યાર્થીઓએ ભાગ લીધો',
+      '“Say Yes to Life, No to Drugs”ના શપથ લેવાયા',
+      'નશાથી માત્ર એક વ્યક્તિ જ નહીં, આખો પરિવાર વિખરાઈ જાય છે; વિદ્યાર્થીઓને નશાના દૂષણથી દૂર રહેવા ઊંડી સમજ આપવામાં આવી',
+      'નશા અંગે માહિતી આપો: MANAS હેલ્પલાઇન 1933'
+    ],
+    tags: ['Savli', 'Say No To Drugs', 'Education'],
+    cardTag: 'સાવલી'
+  },
+  {
+    code: 'DhNqANAIJpL',
+    kind: 'reel',
+    publishedAt: '2026-12-21T14:07:51.000Z',
+    category: 'City',
+    videoCategory: 'Vadodara News',
+    filterType: 'Ground reports',
+    location: 'Gajrawadi',
+    title: 'Gajrawadi’s Kavi Premanand government school to become a modern ‘concept school’',
+    titleGu: 'ગાજરાવાડીની કવિ પ્રેમાનંદ શાળા બનશે અત્યાધુનિક ‘કોન્સેપ્ટ સ્કૂલ’',
+    excerpt: 'The Nagar Prathmik Shikshan Samiti’s Kavi Premanand school at Gajrawadi will be developed as a modern ‘concept school’.',
+    excerptGu: 'નગર પ્રાથમિક શિક્ષણ સમિતિની ગાજરાવાડી સ્થિત કવિ પ્રેમાનંદ શાળાને આધુનિક ‘કોન્સેપ્ટ સ્કૂલ’ તરીકે વિકસાવવામાં આવશે.',
+    points: [
+      'A new 25-classroom building will cost about ₹3.50 crore, with support from the Samagra Shiksha Abhiyan.',
+      'Education from Balvatika to Class 10 on one campus.',
+      'Robotics and coding labs.',
+      'A sports complex and a well-equipped library.',
+      'CCTV cameras, a smart attendance system and air-conditioned halls.',
+      'More than 3,000 students are expected to benefit, getting facilities like those of private schools.'
+    ],
+    pointsGu: [
+      'સમગ્ર શિક્ષા અભિયાનના સહયોગથી આશરે ₹3.50 કરોડના ખર્ચે 25 વર્ગખંડનું નવું ભવન',
+      'બાલવાટિકાથી ધોરણ-10 સુધીનું શિક્ષણ એક જ કેમ્પસમાં',
+      'રોબોટિક્સ લેબ અને કોડિંગ લેબ',
+      'સ્પોર્ટ્સ કોમ્પ્લેક્સ અને સુસજ્જ લાઈબ્રેરી',
+      'CCTV કેમેરા, સ્માર્ટ એટેન્ડન્સ સિસ્ટમ અને વાતાનુકૂલિત હોલ',
+      '3,000થી વધુ વિદ્યાર્થીઓને લાભ મળવાની અપેક્ષા; સરકારી શાળાના બાળકોને પણ ખાનગી શાળાઓ જેવી આધુનિક સુવિધાઓ મળશે'
+    ],
+    tags: ['Vadodara', 'Concept School', 'Education'],
+    isTrending: true
+  },
+  {
+    code: 'DhNFf89osBL',
+    kind: 'reel',
+    publishedAt: '2026-12-21T08:48:53.000Z',
+    category: 'Crime',
+    videoCategory: 'Vadodara Breaking',
+    filterType: 'Bulletins',
+    location: 'Makarpura',
+    title: 'Makarpura: video of man beaten at home over money recovery goes viral',
+    titleGu: 'મકરપુરામાં પઠાણી ઉઘરાણીનો વીડિયો વાયરલ: ઘરમાં ઘૂસી યુવકને માર મારતા દૃશ્યો',
+    excerpt: 'A video circulating on social media shows people entering a home and assaulting a young man over a money matter.',
+    excerptGu: 'સોશિયલ મીડિયા પર એક વીડિયો વાયરલ થયો છે, જેમાં સામાન્ય નાણાકીય બાબતમાં ઘરમાં ઘૂસીને એક યુવક સાથે મારામારી કરાતી હોવાના દૃશ્યો જોવા મળે છે.',
+    points: [
+      'The video is initially believed to be from the Makarpura area.',
+      'The young man is alleged to have been beaten over aggressive debt recovery (pathani ughrani).',
+      'India News 18 does not independently verify this viral video.',
+      'If you are being harassed by moneylenders, complain at your nearest police station or call 100/112.'
+    ],
+    pointsGu: [
+      'વાયરલ વીડિયો મકરપુરા વિસ્તારનો હોવાનું પ્રાથમિક અનુમાન',
+      'પઠાણી ઉઘરાણી મામલે યુવકને માર મારવામાં આવતો હોવાનો આક્ષેપ',
+      'India News 18 આ વાયરલ વીડિયોની સ્વતંત્ર પુષ્ટિ કરતું નથી',
+      'વ્યાજખોરોના ત્રાસનો ભોગ બન્યા હોવ તો નજીકના પોલીસ સ્ટેશન અથવા 100/112 પર ફરિયાદ કરો'
+    ],
+    tags: ['Makarpura', 'Viral Video', 'Moneylenders']
+  },
+  {
+    code: 'DhLZemrosAd',
+    kind: 'reel',
+    publishedAt: '2026-12-20T17:04:59.000Z',
+    category: 'Crime',
+    videoCategory: 'National News',
+    filterType: 'Bulletins',
+    location: 'Pune',
+    title: 'Cyber attack on Bank of Maharashtra: about ₹92 crore stolen, including from BCCI and government accounts',
+    titleGu: 'બેંક ઓફ મહારાષ્ટ્ર પર સાયબર હુમલો: BCCI અને સરકારી ખાતામાંથી ₹92 કરોડની ચોરી',
+    excerpt: 'Between 14 and 17 December, cyber criminals broke into Bank of Maharashtra’s online banking and OTP systems and withdrew about ₹92 crore.',
+    excerptGu: '14થી 17 ડિસેમ્બર દરમિયાન સાયબર ગુનેગારોએ બેંક ઓફ મહારાષ્ટ્રની ઓનલાઇન બેંકિંગ અને OTP સિસ્ટમમાં ઘૂસણખોરી કરી આશરે ₹92 કરોડ ઉપાડી લીધા.',
+    points: [
+      'About ₹88 crore was taken from the account of the Maharashtra government’s CM Gram Sadak Yojana.',
+      'About ₹3.5 crore was taken from BCCI’s account, according to Pune Police Commissioner Amitesh Kumar.',
+      'The money was moved to 57 banks through 1,113 transactions.',
+      'According to BCCI’s statement, its ₹3.92 crore has been recovered.',
+      'Never share your OTP, PIN or password with anyone. If you are hit by cyber fraud, call 1930 immediately.'
+    ],
+    pointsGu: [
+      'મહારાષ્ટ્ર સરકારની CM ગ્રામ સડક યોજનાના ખાતામાંથી આશરે ₹88 કરોડ',
+      'BCCIના ખાતામાંથી આશરે ₹3.5 કરોડ (પુણે પોલીસ કમિશનર અમિતેશ કુમાર મુજબ)',
+      '1,113 ટ્રાન્ઝેક્શનથી 57 બેંકોમાં પૈસા ટ્રાન્સફર',
+      'BCCIના નિવેદન મુજબ તેના ₹3.92 કરોડ પરત મળી ગયા',
+      'તમારો OTP, PIN કે પાસવર્ડ ક્યારેય કોઈ સાથે શેર ન કરો. સાયબર ફ્રોડ થાય તો તરત 1930 પર કોલ કરો'
+    ],
+    tags: ['Cyber Fraud', 'Bank of Maharashtra', 'BCCI'],
+    cardTag: 'પુણે',
+    isTrending: true
+  },
+  {
+    code: 'DhLYbtooM9v',
+    kind: 'reel',
+    publishedAt: '2026-12-20T16:55:51.000Z',
+    category: 'Crime',
+    videoCategory: 'Vadodara District',
+    filterType: 'Bulletins',
+    location: 'Madodhar Canal Road, Waghodia',
+    title: 'Waghodia: bloody clash between two groups over an Instagram friend request; 8 booked',
+    titleGu: 'વાઘોડિયામાં ઇન્સ્ટાગ્રામ ફ્રેન્ડ રિક્વેસ્ટ મુદ્દે લોહિયાળ મારામારી',
+    excerpt: 'A violent clash broke out between two groups on Madodhar Canal Road in Waghodia, Vadodara district.',
+    excerptGu: 'વડોદરા જિલ્લાના વાઘોડિયાના માડોધર કેનાલ રોડ પર બે જૂથો વચ્ચે હિંસક અથડામણ સર્જાઈ હતી.',
+    points: [
+      'The quarrel was over a friend request sent to a man’s wife.',
+      'The two sides attacked each other with a blade, stones and sharp bangles (kadas).',
+      'A young man was seriously injured by a blade cut to his neck and was taken to hospital.',
+      'The other side alleges one of them was hit on the forehead with a kada.',
+      'Both sides have filed complaints against each other at Waghodia police station.',
+      'Police have registered a case against 8 people in all and stepped up the investigation.',
+      'In the video: Yograj Parmar, the injured young man.'
+    ],
+    pointsGu: [
+      'પત્નીને ફ્રેન્ડ રિક્વેસ્ટ મોકલવા બાબતે તકરાર થઈ હતી',
+      'બ્લેડ, પથ્થર અને ધારદાર કડાં વડે સામસામે હુમલો',
+      'ગળા પર બ્લેડ વાગતા યુવક ગંભીર, હોસ્પિટલમાં ખસેડાયો',
+      'સામે પક્ષે કપાળમાં કડું મારી ઇજા પહોંચાડ્યાનો આક્ષેપ',
+      'વાઘોડિયા પોલીસ સ્ટેશનમાં બંને પક્ષોની સામસામે ફરિયાદ',
+      'પોલીસે કુલ 8 શખ્સો વિરુદ્ધ ગુનો નોંધી તપાસ તેજ કરી છે',
+      'વીડિયોમાં: યોગરાજ પરમાર, ઇજાગ્રસ્ત યુવક'
+    ],
+    tags: ['Waghodia', 'Instagram', 'Waghodia Police'],
+    cardTag: 'વાઘોડિયા'
+  },
+  {
     code: 'DhPvcssSXm9',
     kind: 'reel',
     publishedAt: '2026-12-22T09:33:55.000Z',
@@ -76,7 +261,6 @@ const INSTAGRAM_STORIES = [
       'ડ્રગ્સ અંગે માહિતી આપો: MANAS હેલ્પલાઇન 1933'
     ],
     tags: ['Nandesari', 'NDPS', 'Vadodara Police'],
-    isLead: true,
     isBreaking: true,
     isTrending: true
   },
