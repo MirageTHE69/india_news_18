@@ -15,7 +15,7 @@ const STORAGE_KEYS = {
 
 // Bump when new stories are added to INSTAGRAM_STORIES, so browsers that
 // already hold saved data pick them up without losing what they have stored.
-const SEED_VERSION = 5;
+const SEED_VERSION = 6;
 
 const DEFAULT_SETTINGS = {
   siteName: 'India News 18',
@@ -49,6 +49,90 @@ const TELE_MANAS = 'If you or someone close to you is going through financial or
 const TELE_MANAS_GU = 'જો તમે કે તમારા કોઈ પ્રિયજન આર્થિક કે માનસિક તણાવમાંથી પસાર થઈ રહ્યા હોય, તો એકલા ન રહો. ટેલી-માનસ હેલ્પલાઇન 14416 પર 24 કલાક નિઃશુલ્ક મદદ ઉપલબ્ધ છે, ગુજરાતીમાં પણ.';
 
 const INSTAGRAM_STORIES = [
+  {
+    code: 'DhPvcssSXm9',
+    kind: 'reel',
+    publishedAt: '2026-12-22T09:33:55.000Z',
+    category: 'Crime',
+    videoCategory: 'Vadodara Breaking',
+    filterType: 'Bulletins',
+    location: 'Nandesari',
+    title: 'Nandesari: man arrested with heroin near railway crossing; supplier declared wanted',
+    titleGu: 'વડોદરાના નંદેસરીમાં હેરોઇનના જથ્થા સાથે એક શખ્સની ધરપકડ',
+    excerpt: 'Acting on a tip-off, Nandesari police raided an area near the Nandesari railway crossing and caught the accused.',
+    excerptGu: 'નંદેસરી પોલીસે બાતમીના આધારે નંદેસરી રેલ્વે ફાટક નજીક દરોડો પાડી આરોપીને ઝડપી પાડ્યો છે.',
+    points: [
+      '0.060 grams of heroin was seized from the accused, Dhavalsinh Chavda.',
+      'Goods worth ₹66,870, including the heroin, a mobile phone and a bike, were seized.',
+      'Pankajbhai of Dashrath village, who allegedly supplied the heroin, has been declared wanted.',
+      'Nandesari police have registered a case under the NDPS Act and begun further investigation.',
+      'To share information about drugs, call the MANAS helpline 1933.'
+    ],
+    pointsGu: [
+      'આરોપી ધવલસિંહ ચાવડા પાસેથી 0.060 ગ્રામ હેરોઇન જપ્ત',
+      'હેરોઇન, મોબાઈલ અને બાઈક સહિત ₹66,870નો મુદ્દામાલ કબજે',
+      'હેરોઇન આપનાર દશરથ ગામના પંકજભાઈને વોન્ટેડ જાહેર કરાયો',
+      'નંદેસરી પોલીસે NDPS એક્ટ હેઠળ ગુનો નોંધી વધુ તપાસ હાથ ધરી છે',
+      'ડ્રગ્સ અંગે માહિતી આપો: MANAS હેલ્પલાઇન 1933'
+    ],
+    tags: ['Nandesari', 'NDPS', 'Vadodara Police'],
+    isLead: true,
+    isBreaking: true,
+    isTrending: true
+  },
+  {
+    code: 'DhPl2mBo-W7',
+    kind: 'reel',
+    publishedAt: '2026-12-22T08:10:04.000Z',
+    category: 'Crime',
+    videoCategory: 'Vadodara Breaking',
+    filterType: 'Bulletins',
+    location: 'Fatehgunj',
+    title: 'Fatehgunj: man beaten with a stick in a busy market; video goes viral',
+    titleGu: 'વડોદરાના ફતેગંજમાં ભરબજારમાં મારામારી: લાકડી વડે માર મારતો વીડિયો વાયરલ',
+    excerpt: 'On a public road in the Fatehgunj area, three young men held a man while a fourth beat him with a stick.',
+    excerptGu: 'ફતેગંજ વિસ્તારમાં જાહેર માર્ગ પર ત્રણ યુવકોએ એક વ્યક્તિને પકડી રાખ્યો હતો, જ્યારે ચોથા યુવકે લાકડી વડે તેને માર માર્યો હતો.',
+    points: [
+      'Footage of the fight has gone viral on social media.',
+      'The incident in the middle of a busy market has caused a stir.',
+      'Residents are afraid.',
+      'It raises questions about law and order: are anti-social elements no longer afraid of the police?',
+      'India News 18 does not independently verify this viral video.'
+    ],
+    pointsGu: [
+      'મારામારીના દ્રશ્યો સોશિયલ મીડિયામાં વાયરલ',
+      'ભરબજારમાં બનેલી ઘટનાથી ચકચાર',
+      'સ્થાનિકોમાં ભયનો માહોલ',
+      'કાયદો અને વ્યવસ્થાની સ્થિતિ સામે સવાલો: શું અસામાજિક તત્વોમાં પોલીસનો કોઈ ડર રહ્યો નથી?',
+      'India News 18 આ વાયરલ વીડિયોની સ્વતંત્ર પુષ્ટિ કરતું નથી'
+    ],
+    tags: ['Fatehgunj', 'Viral Video', 'Vadodara Police'],
+    isTrending: true
+  },
+  {
+    code: 'DhPjfy3ICB3',
+    kind: 'reel',
+    publishedAt: '2026-12-22T07:49:29.000Z',
+    category: 'Crime',
+    videoCategory: 'Vadodara Breaking',
+    filterType: 'Bulletins',
+    location: 'Vadodara',
+    title: 'Update: police seize Rashmi Kundra’s BMW, but she is still not found',
+    titleGu: 'અપડેટ: રશ્મી કુન્દ્રાની BMW કાર પોલીસે કબજે કરી',
+    excerpt: 'DCB police had formed several teams to search for Rashmi Kundra.',
+    excerptGu: 'DCB પોલીસે વિવિધ ટીમો બનાવી રશ્મી કુન્દ્રાની શોધખોળ હાથ ધરી હતી.',
+    points: [
+      'The police did not find Rashmi Kundra.',
+      'But they found her BMW car.',
+      'Police have seized the car and begun further investigation.'
+    ],
+    pointsGu: [
+      'પોલીસને રશ્મી કુન્દ્રા તો મળી નહીં',
+      'પરંતુ તેની BMW કાર મળી આવી',
+      'પોલીસે કાર કબજે કરી વધુ તપાસ હાથ ધરી'
+    ],
+    tags: ['DCB Police', 'Vadodara']
+  },
   {
     code: 'DgE4NuLyb83',
     kind: 'reel',
@@ -103,7 +187,6 @@ const INSTAGRAM_STORIES = [
       'જુગારધારા હેઠળ ગુનો નોંધી કાયદેસરની કાર્યવાહી હાથ ધરાઈ'
     ],
     tags: ['Makarpura', 'Cricket Betting', 'Vadodara Police'],
-    isLead: true,
     isBreaking: true,
     isTrending: true
   },
